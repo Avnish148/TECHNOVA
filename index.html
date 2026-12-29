@@ -1,0 +1,543 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TECHNOVA | Explore The Future</title>
+
+<!-- INTERNAL CSS -->
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 80px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0b1122;
+    border-bottom: 1px solid #202d49;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #748cff;
+}
+
+.nav-links a {
+    color: #c4cce0;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #8c9fff;
+}
+
+.nav-button {
+    background: linear-gradient(90deg,#426cff,#9654ff);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background:
+        linear-gradient(90deg,
+        rgba(8,13,27,0.96) 10%,
+        rgba(8,13,27,0.65) 55%,
+        rgba(8,13,27,0.15)),
+        url("images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: #17274d;
+    border: 1px solid #405c9d;
+    color: #a7baff;
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 62px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #8297ff;
+}
+
+.hero p {
+    color: #c0c9dc;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: linear-gradient(90deg,#426cff,#9654ff);
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #7955ff66;
+}
+
+.secondary-btn {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #7183ac;
+    padding: 14px 25px;
+    border-radius: 7px;
+    margin-left: 12px;
+}
+
+/* STATISTICS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 40px 8%;
+    background: #10182c;
+    text-align: center;
+    gap: 20px;
+}
+
+.stat h2 {
+    color: #8297ff;
+    font-size: 30px;
+}
+
+.stat p {
+    color: #9ba9c4;
+    font-size: 13px;
+}
+
+/* SECTION */
+
+.section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #9ba9c4;
+}
+
+/* TECHNOLOGY CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #111b31;
+    border: 1px solid #263655;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #8297ff;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #a7b2c9;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.card a {
+    color: #8da5ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* INNOVATION */
+
+.innovation {
+    background: #10182c;
+    text-align: center;
+}
+
+.innovation-box {
+    background: linear-gradient(110deg,#182a5a,#301b5c);
+    border: 1px solid #4b4d91;
+    padding: 60px 20px;
+    border-radius: 15px;
+}
+
+.innovation-box h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.innovation-box p {
+    color: #c1cbe2;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 40px 8%;
+    text-align: center;
+    background: #050914;
+    border-top: 1px solid #202d49;
+}
+
+footer p {
+    color: #8997b2;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+
+    .navbar {
+        padding: 15px 5%;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        margin: 5px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 70px 6%;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:480px) {
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .section-title h2 {
+        font-size: 27px;
+    }
+
+    .secondary-btn {
+        margin: 15px 0 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <div class="logo">TECH<span>NOVA.</span></div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="ai.html">AI World</a>
+        <a href="coding.html">Coding</a>
+        <a href="tech.html">Tech Zone</a>
+        <a href="about.html">About</a>
+    </div>
+
+    <a href="#explore" class="nav-button">
+        Explore Now
+    </a>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-tag">
+            ✦ WELCOME TO THE FUTURE
+        </div>
+
+        <h1>
+            Explore The<br>
+            <span>Future Of Technology</span>
+        </h1>
+
+        <p>
+            Discover the world of Artificial Intelligence,
+            Programming, Gadgets and Digital Innovation.
+            Learn something new and explore the future
+            with TECHNOVA.
+        </p>
+
+        <a href="#explore" class="primary-btn">
+            Explore Technology →
+        </a>
+
+        <a href="about.html" class="secondary-btn">
+            Discover More
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- STATISTICS -->
+
+<section class="stats">
+
+    <div class="stat">
+        <h2>AI</h2>
+        <p>Artificial Intelligence</p>
+    </div>
+
+    <div class="stat">
+        <h2>∞</h2>
+        <p>Infinite Possibilities</p>
+    </div>
+
+    <div class="stat">
+        <h2>24/7</h2>
+        <p>Digital Innovation</p>
+    </div>
+
+    <div class="stat">
+        <h2>100%</h2>
+        <p>Future Focused</p>
+    </div>
+
+</section>
+
+
+<!-- EXPLORE TECHNOLOGY -->
+
+<section class="section" id="explore">
+
+    <div class="section-title">
+        <h2>Explore Our Universe</h2>
+        <p>Discover the different worlds of technology.</p>
+    </div>
+
+    <div class="cards">
+
+        <!-- AI CARD -->
+
+        <div class="card">
+
+            <img src="ai.jpg" alt="Artificial Intelligence">
+
+            <div class="card-content">
+
+                <h3>Artificial Intelligence</h3>
+
+                <p>
+                    Explore AI, machine learning and
+                    intelligent digital systems.
+                </p>
+
+                <a href="ai.html">Explore AI →</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CODING CARD -->
+
+        <div class="card">
+
+            <img src="coding.jpg" alt="Programming and Coding">
+
+            <div class="card-content">
+
+                <h3>Programming & Coding</h3>
+
+                <p>
+                    Discover programming languages,
+                    web development and coding.
+                </p>
+
+                <a href="coding.html">Explore Coding →</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- TECH CARD -->
+
+        <div class="card">
+
+            <img src="gadgets.jpg" alt="Technology Gadgets">
+
+            <div class="card-content">
+
+                <h3>Latest Technology</h3>
+
+                <p>
+                    Explore computers, gadgets and
+                    exciting technology innovations.
+                </p>
+
+                <a href="tech.html">Explore Tech →</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INNOVATION SECTION -->
+
+<section class="section innovation">
+
+    <div class="innovation-box">
+
+        <h2>Innovation Never Stops.</h2>
+
+        <p>
+            The future belongs to those who
+            explore, learn and innovate.
+        </p>
+
+        <a href="about.html" class="primary-btn">
+            Discover TECHNOVA →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="logo">
+        TECH<span>NOVA.</span>
+    </div>
+
+    <p>Exploring Technology. Inspiring Innovation.</p>
+
+    <p>© 2026 TECHNOVA. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coding Hub | TECHNOVA</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080d20;
+    color: white;
+}
+
+nav {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0d1430;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #48c8ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #48c8ff;
+}
+
+.hero {
+    min-height: 420px;
+    padding: 110px 8%;
+    text-align: center;
+    background:
+    linear-gradient(rgba(5,10,30,.85),rgba(5,10,30,.75)),
+    url("images/coding.jpg") center/cover;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #48c8ff;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section > p {
+    color: #b8c3df;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #121c3b;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px #1764a655;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #48c8ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c1cbe0;
+    line-height: 1.6;
+}
+
+.code-box {
+    background: #111a35;
+    border: 1px solid #263b68;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    max-width: 750px;
+    margin: 35px auto 0;
+    overflow-x: auto;
+}
+
+.code-box h3 {
+    color: #48c8ff;
+    margin-bottom: 15px;
+}
+
+pre {
+    color: #a7e8ff;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.info {
+    margin: 20px 8% 60px;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    background: linear-gradient(120deg,#172b59,#40216c);
+}
+
+.info h2 {
+    margin-bottom: 15px;
+}
+
+.info p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+footer {
+    background: #050916;
+    padding: 25px;
+    text-align: center;
+    color: #9ba9c9;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">TECHNOVA</div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="ai.html">AI World</a>
+        <a href="coding.html">Coding</a>
+        <a href="tech.html">Technology</a>
+        <a href="about.html">About</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to <span>Coding Hub</span></h1>
+    <p>
+        Learn programming, explore web development
+        and turn your creative ideas into reality.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Explore Programming</h2>
+    <p>
+        Discover the languages and tools that power
+        modern websites, applications and software.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="coding.jpg" alt="HTML and CSS">
+            <div class="card-content">
+                <h3>HTML & CSS</h3>
+                <p>
+                    Build beautiful websites using HTML
+                    for structure and CSS for design.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="ai.jpg" alt="JavaScript">
+            <div class="card-content">
+                <h3>JavaScript</h3>
+                <p>
+                    Make websites interactive with
+                    buttons, animations and dynamic features.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="gadgets.jpg" alt="Programming">
+            <div class="card-content">
+                <h3>Programming</h3>
+                <p>
+                    Learn logical thinking and create
+                    useful applications with programming.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="code-box">
+        <h3>Your First HTML Code</h3>
+        <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+    &lt;p&gt;Welcome to coding.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </pre>
+    </div>
+
+</section>
+
+<div class="info">
+    <h2>Code Your Future</h2>
+    <p>
+        Every expert programmer started with a single line of code.
+        Start learning today and build something amazing.
+    </p>
+</div>
+
+<footer>
+    © 2026 TECHNOVA | Future of Technology
+</footer>
+
+</body>
+</html>

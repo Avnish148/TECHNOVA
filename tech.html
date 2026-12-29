@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technology Hub | TECHNOVA</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080d20;
+    color: white;
+}
+
+nav {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0d1430;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #48c8ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #48c8ff;
+}
+
+.hero {
+    min-height: 420px;
+    padding: 110px 8%;
+    text-align: center;
+    background:
+    linear-gradient(rgba(5,10,30,.82),rgba(5,10,30,.75)),
+    url("images/gadgets.jpg") center/cover;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #48c8ff;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section > p {
+    color: #b8c3df;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #121c3b;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px #1764a655;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #48c8ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c1cbe0;
+    line-height: 1.6;
+}
+
+.info {
+    margin: 20px 8% 60px;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    background: linear-gradient(120deg,#172b59,#40216c);
+}
+
+.info h2 {
+    margin-bottom: 15px;
+}
+
+.info p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+footer {
+    background: #050916;
+    padding: 25px;
+    text-align: center;
+    color: #9ba9c9;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">TECHNOVA</div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="ai.html">AI World</a>
+        <a href="coding.html">Coding</a>
+        <a href="tech.html">Technology</a>
+        <a href="about.html">About</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Explore <span>Technology</span></h1>
+    <p>
+        Discover modern gadgets, smart devices and
+        innovations that are changing the world.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Modern Technologies</h2>
+    <p>
+        Explore some of the most exciting technologies
+        shaping our digital future.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="gadgets.jpg" alt="Smart Gadgets">
+            <div class="card-content">
+                <h3>Smart Gadgets</h3>
+                <p>
+                    Discover smartphones, laptops and smart
+                    devices designed to make everyday life easier.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="ai.jpg" alt="Artificial Intelligence">
+            <div class="card-content">
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    AI is transforming industries through
+                    intelligent systems and automation.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="coding.jpg" alt="Digital Innovation">
+            <div class="card-content">
+                <h3>Digital Innovation</h3>
+                <p>
+                    Software and programming are creating
+                    new possibilities for the digital generation.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div class="info">
+    <h2>Technology Never Stops</h2>
+    <p>
+        From smart devices to artificial intelligence,
+        technology continues to connect people,
+        solve problems and shape tomorrow.
+    </p>
+</div>
+
+<footer>
+    © 2026 TECHNOVA | Future of Technology
+</footer>
+
+</body>
+</html>
